@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container" id="first-page">
+    <h1>Welcome to BTS Quiz💜</h1>
+    <button onclick="startQuiz()">Start Quiz</button>
+    <img style="padding-top: 10px;" src="bts1.jpg" alt="">
+  </div>
+
+  <div class="container hide" id="second-page">
+    <h2 id="question-text"></h2>
+    <div id="options-area"></div>
+    <button id="next-btn" class="hide" onclick="nextQuestion()">Next</button>
+  </div>
+
+  <div class="container hide" id="third-page">
+    <h2>Your Score</h2>
+    <p id="score-output"></p>
+    <p id="message"></p>
+    <button onclick="location.reload()">Restart Quiz</button>
+  </div>
+
+  <script src="result.js"></script>
+</body>
+</html>
